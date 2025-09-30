@@ -1,0 +1,9 @@
+customer_id,first_name,last_name,age,city,signup_date,purchases,total_spent
+101,Alice,Smith,25,Toronto,2023-01-15,5,250.75
+102,Bob,Johnson,32,Vancouver,2022-11-20,10,1200.4
+103,Charlie,Brown,37,Montreal,2021-06-05,7,560.0
+104,Diana,Taylor,29,Calgary,2023-03-12,3,150.5
+105,Ethan,Lee,41,Ottawa,2022-07-30,12,2000.0
+106,Fiona,White,35,Toronto,2021-12-25,6,750.25
+107,George,Clark,28,Edmonton,2023-02-18,8,640.1
+108,Hannah,Hall,40,Vancouver,2022-09-10,9,980.9
